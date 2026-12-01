@@ -25,7 +25,7 @@ Headless GUI check: run with `QT_QPA_PLATFORM=offscreen`, select the port `"simu
 - point `hpcs.storage.DATA_DIR` at a temp dir, so the user's history DB is not touched
 - replace `hpcs.app.QtCore.QSettings` with an INI-file factory in that temp dir, so the user's preferences are not touched
 
-There is no linter/formatter config and no git repo.
+There is no linter/formatter config. Git repo is public on GitHub (markuh29/hopoocolor-software-for-mac): never commit personal paths, `diagnose/` dumps or the vendor installer.
 
 ## Architecture
 
