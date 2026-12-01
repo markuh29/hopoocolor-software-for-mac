@@ -135,3 +135,7 @@ In der CrossOver-Flasche `OHSP_Setup…exe` installieren und den COM-Port auf da
 ```
 
 Aufbau: `protocol.py` (Datenpakete, beide Varianten) → `device.py` (Befehle, Messablauf) → `record.py` (2912-Byte-Datensatz) → `average.py` (Mittelung) → `colorimetry.py` (eigene Berechnungen, TM-30/SSI/TLCI wie im Evaluator; `tlci.py`/`tlci_data.py` aus dem Evaluator übernommen) → `storage.py` / `export.py` / `evaluator_export.py` → `views.py` (Diagramme) + `stability.py` (Stabilitätserkennung) + `app.py` (Fenster, Steuerleiste, Aufnahme-Panel, Mess-Modi). `simulator.py` verhält sich wie das Gerät. `data/chroma.txt` und `data/sdcm.txt` (ANSI-Felder, MacAdam-Ellipsen) stammen aus dem OHSP-Installer.
+
+## Lizenz / License
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): free to use, modify and share for any **non-commercial** purpose. Commercial use is not permitted without written permission from the author.
